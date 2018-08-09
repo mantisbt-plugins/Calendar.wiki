@@ -29,6 +29,8 @@ Welcome to the Calendar wiki!
 ### Step 11:
 ![Step11](https://github.com/brlumen/Calendar-Wiki/blob/master/Screenshots/step11.png)
 ### Step 12:
+In the settings in the "Permitted URI redirection" you will need to specify the following URL:
+https://*YOU_DOMAIN_HOSTED_MANTISBT*/plugin.php?page=Calendar/user_config_google
 ![Step12](https://github.com/brlumen/Calendar-Wiki/blob/master/Screenshots/step12.png)
 ### Step 13:
 ![Step13](https://github.com/brlumen/Calendar-Wiki/blob/master/Screenshots/step13.png)
