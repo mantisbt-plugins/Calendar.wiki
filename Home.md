@@ -57,4 +57,4 @@ Otherwise, download the file again and repeat step 16.
 ### Step 22:
 ![Step22](https://github.com/brlumen/Calendar-Wiki/blob/master/Screenshots/step22.png)
 
-## Complete!!!
+## Setup is complete!!!
