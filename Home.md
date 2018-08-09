@@ -44,6 +44,8 @@ https://*YOU_DOMAIN_HOSTED_MANTISBT*/plugin.php?page=Calendar/user_config_google
 Be sure that you have this line displayed.
 Otherwise, download the file again and repeat step 16.
 ![Step17](https://github.com/brlumen/Calendar-Wiki/blob/master/Screenshots/step17.png)
+
+## !!!Next steps are performed by end users!!!
 ### Step 18:
 ![Step18](https://github.com/brlumen/Calendar-Wiki/blob/master/Screenshots/step18.png)
 ### Step 19:
