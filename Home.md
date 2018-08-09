@@ -39,6 +39,8 @@ Welcome to the Calendar wiki!
 ### Step 16:
 ![Step16](https://github.com/brlumen/Calendar-Wiki/blob/master/Screenshots/step16.png)
 ### Step 17:
+Be sure that you have this line displayed.
+Otherwise, download the file again and repeat step 16.
 ![Step17](https://github.com/brlumen/Calendar-Wiki/blob/master/Screenshots/step17.png)
 ### Step 18:
 ![Step18](https://github.com/brlumen/Calendar-Wiki/blob/master/Screenshots/step18.png)
