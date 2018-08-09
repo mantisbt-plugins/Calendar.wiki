@@ -4,6 +4,7 @@ Welcome to the Calendar wiki!
 
 ### Follow the steps in the screenshots:
 
+![Step0](https://github.com/brlumen/Calendar-Wiki/blob/master/Screenshots/step0.png)
 ![Step1](https://github.com/brlumen/Calendar-Wiki/blob/master/Screenshots/step1.png)
 ![Step2](https://github.com/brlumen/Calendar-Wiki/blob/master/Screenshots/step2.png)
 ![Step3](https://github.com/brlumen/Calendar-Wiki/blob/master/Screenshots/step3.png)
