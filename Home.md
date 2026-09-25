@@ -6,5 +6,5 @@ Calendar is a MantisBT plugin that adds event scheduling on top of issues, with 
 
 - [Installation](Installation) — requirements, installing and upgrading the plugin.
 - [Google Calendar Sync](Google-Calendar-Sync) — enabling the one-way synchronization, step by step with screenshots.
-- [Reminders and Notifications](Reminders-and-Notifications) — e-mail reminders about upcoming events and notifications about changes (3.0.0+).
-- [Public API for other plugins](Public-API-for-other-plugins) — creating events, writing event history and subscribing to calendar signals from your own plugin (3.0.0+).
+- [Reminders and Notifications](Reminders-and-Notifications) — e-mail reminders about upcoming events, notifications about changes, replies to invitations and the .ics file (3.0.0+).
+- [Public API for other plugins](Public-API-for-other-plugins) — creating events, writing event history, replies, reminders, the .ics file and calendar signals from your own plugin (3.0.0+).
